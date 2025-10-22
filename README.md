@@ -1,1 +1,3 @@
 # Insurance Actuarial Services
+
+This project implements an actuarial modeling platform for consulting firms specializing in insurance risk assessment. The contract manages loss projections with confidence intervals and time periods, tracks reserve estimates by separating case reserves from IBNR (incurred but not reported) calculations, handles rate filing submissions with regulatory justifications, and maintains compliance workflows through approval mechanisms. Features an authorization system for certified actuaries and uses Stacks block heights for temporal tracking. Pretty straightforward implementation that covers the essential actuarial functions needed for professional practice.
